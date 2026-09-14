@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savills Scout — Recruitment Workspace (Prototype)</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%2314161d'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23f2b705' font-family='Georgia'>S</text></svg>">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">Savills <b>Scout</b></div>
+      <div class="sub">Recruitment Workspace</div>
+    </div>
+    <nav class="nav">
+      <a href="#dashboard"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>Dashboard</a>
+      <div class="navsec">Hire</div>
+      <a href="#inbox"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11L2 12v6a2 2 0 002 2h16a2 2 0 002-2v-6l-3.45-6.89A2 2 0 0016.76 4H7.24a2 2 0 00-1.79 1.11z"/></svg>Inbox</a>
+      <a href="#screen"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Candidate Screening<span class="badge" id="nav-badge">0</span></a>
+      <a href="#compose"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>JD Builder</a>
+      <a href="#pipeline"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>Pipeline</a>
+      <a href="#docs"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>Onboarding Documents</a>
+      <div class="navsec">Govern</div>
+      <a href="#fairness"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 6h6zM19 7l3 6h-6z"/></svg>Fairness</a>
+      <a href="#impact"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>Impact</a>
+      <a href="#sync"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>HRIQ sync</a>
+      <a href="#audit"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>Audit trail</a>
+      <div class="navsec">Grow</div>
+      <a href="#bench"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>Bench</a>
+      <a href="#guide"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>Demo guide</a>
+    </nav>
+    <div class="sidefoot">
+      <b>Working prototype</b> — synthetic data, deterministic demo. HRIQ sync simulated.<br><br>
+      IMDA OIP Call 29 · Savills challenge
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="topbar">
+      <h1 id="title">Dashboard</h1>
+      <span id="blindflag">● Blind screening on · Identity hidden</span>
+      <div class="reqpick" id="reqpick" style="display:none;">
+        Requisition
+        <select id="reqsel">
+          <option value="REQ-1024">REQ-1024 · Property Management Executive</option>
+          <option value="REQ-1031">REQ-1031 · Senior Leasing Manager, Retail</option>
+        </select>
+      </div>
+    </div>
+    <div class="content" id="content"></div>
+  </main>
+
+  <div id="toasts"></div>
+  <div id="modal-bg" onclick="if(event.target===this)closeModal()"><div id="modal"></div></div>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
